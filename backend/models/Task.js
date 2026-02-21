@@ -12,7 +12,16 @@ const taskSchema = new mongoose.Schema({
   description: {
     type: String,
     default: ""
-  }
+  },
+  price: {
+    type: Number,
+    required: true
+  },
+  image: {
+  type: String,
+  default: ""
+}
+
 }, { timestamps: true });
 
 module.exports = mongoose.model("Task", taskSchema);
